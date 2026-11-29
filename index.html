@@ -210,7 +210,7 @@ function ok(){var good=true;[].forEach.call(S[i].querySelectorAll('[required]'),
 function build(){var d=data(),t='BRIEFING · ADIN MÍDIA\n\n';Object.keys(d).forEach(function(k){t+=k+': '+d[k]+'\n'});
  document.getElementById('sum').textContent=t;var enc=encodeURIComponent(t);
  document.getElementById('wa').href='https://wa.me/244939621552?text='+enc;
- document.getElementById('ml').href='mailto:adinmidia26@gmail.com?subject='+encodeURIComponent('Briefing – '+(d['Empresa']||'Novo cliente'))+'&body='+enc;document.getElementById('ml').setAttribute('target','_self');window._t=t}
+ document.getElementById('ml').href='https://mail.google.com/mail/?view=cm&fs=1&to=adinmidia26%40gmail.com&su='+encodeURIComponent('Briefing – '+(d['Empresa']||'Novo cliente'))+'&body='+enc;document.getElementById('ml').setAttribute('target','_blank');document.getElementById('ml').setAttribute('rel','noopener');window._t=t}
 document.getElementById('nx').onclick=function(){if(ok()){save();show(i+1)}};
 document.getElementById('bk').onclick=function(){show(i-1)};
 document.getElementById('cp').onclick=function(){var b=this;try{navigator.clipboard.writeText(window._t).then(function(){b.textContent='Copiado ✓'})}catch(e){var r=document.createRange();r.selectNodeContents(document.getElementById('sum'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selecionado: copie'}};
