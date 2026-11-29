@@ -20,7 +20,8 @@ header{display:flex;align-items:center;justify-content:space-between;gap:12px;pa
 .logo img{display:block;width:min(480px,78vw);height:auto;max-height:125px;object-fit:contain;object-position:left center;filter:brightness(0) invert(1)}
 .tag{font-size:12px;color:var(--mut)}
 @media(max-width:380px){header .tag{display:none}}
-.hero{padding:34px 0 22px;animation:rise-in .65s cubic-bezier(.2,.7,.25,1) both}
+.hero{padding:34px 0 22px;margin:0;text-align:left;animation:rise-in .65s cubic-bezier(.2,.7,.25,1) both}
+.hero h1,.hero p{margin-left:0;padding-left:0;text-align:left}
 @keyframes rise-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
 .hero h1{font-size:clamp(28px,6vw,44px);line-height:1.1;margin:0 0 12px;font-weight:800}
 .hero h1 span{background:linear-gradient(90deg,var(--pr),var(--pr2));-webkit-background-clip:text;background-clip:text;color:transparent}
